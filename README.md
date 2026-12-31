@@ -4,6 +4,11 @@ Part of the [solar-radio-imaging-spectroscopy](https://github.com/i4Ds/solar-rad
 sabbatical (FHNW / i4DS). MWA imaging itself lives in
 [solar-burst-multiview](https://github.com/i4Ds/solar-burst-multiview).
 
+**Results gallery:** the results of this repository (STIX flares and e-Callisto bursts
+during MWA observations, spectrograms, light curves, MWA movies) are now shown together
+with all other MWA burst work in the bursts gallery,
+[i4Ds/mwa-bursts](https://github.com/i4Ds/mwa-bursts) (private). The code stays here.
+
 This repository provides tools for analyzing and comparing data from 
 [STIX](https://datacenter.stix.i4ds.net/) (Spectrometer/Telescope for Imaging X-rays aboard Solar Orbiter) 
 and the [MWA](https://www.mwatelescope.org/) (Murchison Widefield Array).
